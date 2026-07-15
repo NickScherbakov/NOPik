@@ -815,13 +815,13 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Проверить обновление</v8:content>
+					<v8:content>Проверить сервис</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Проверить наличие новой версии расширения на GitHub</v8:content>
+					<v8:content>Проверить доступность RAG-сервиса НОПик</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Action>ПроверитьОбновлениеКоманда</Action>
