@@ -9,7 +9,7 @@
 					<v8:content>НОПи</v8:content>
 				</v8:item>
 			</Synonym>
-			<Comment>RPA подсистема мониторинга API маркетплейсов</Comment>
+			<Comment>Глобальный поиск и чат с НОПиК (расширенный поиск, специальный API "rpa,"/"чат,", диагностика ИБ). Несмотря на имя подсистемы, к мониторингу API маркетплейсов состав (Content) отношения не имеет — имя, судя по всему, скопировано из другого проекта.</Comment>
 			<IncludeHelpInContents>true</IncludeHelpInContents>
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>

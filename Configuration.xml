@@ -65,7 +65,7 @@
 			<DefaultRoles>
 				<xr:Item xsi:type="xr:MDObjectRef">Role.НОП_ОсновнаяРоль</xr:Item>
 			</DefaultRoles>
-			<Vendor>http://nopi.pro</Vendor>
+			<Vendor>http://nopikreport.store</Vendor>
 			<Version>0.1.6</Version>
 			<DefaultSearchForm>CommonForm.НОП_ФормаПоиска</DefaultSearchForm>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
