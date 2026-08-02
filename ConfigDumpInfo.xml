@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="CommonForm.НОП_ФормаПоиска" id="0d4f5a83-d37f-4dd3-80ec-938d498390c7" configVersion="c601d1088af1143e73594d97a78fa882a6d69c96"/>
+		<Metadata name="CommonForm.НОП_ФормаПоиска.Form" id="0d4f5a83-d37f-4dd3-80ec-938d498390c7.0" configVersion="8da7ca39c9c43bac33428c3ff342526425227f5e"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискВызовСервера" id="8dc1cad5-ba96-45cb-b9fe-d64e30be4dc3" configVersion="8d8f62557409b321da0ef37f95736ce8501cf584"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискВызовСервера.Module" id="8dc1cad5-ba96-45cb-b9fe-d64e30be4dc3.0" configVersion="079b92ba2a7f09cfc44f6eec547409bd22051b22"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискКлиент" id="0065edc6-5795-432a-a87e-173cdf5171d2" configVersion="e34beb2bfdff5c72cde3a56086db3a8f432f3722"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискКлиент.Module" id="0065edc6-5795-432a-a87e-173cdf5171d2.0" configVersion="8dd3e0ccafc6ecb31d101736c8f4e1b95a482d3c"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискКлиентСервер" id="8547ac65-1395-4746-b259-f69388ba88fb" configVersion="b3ecf5d32d01185c216e03df87280049284e094a"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискКлиентСервер.Module" id="8547ac65-1395-4746-b259-f69388ba88fb.0" configVersion="9bae2e54e015e63d30be740b8e16bdd83c3f56b7"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискСервер" id="8892d5ca-a741-4809-a4ff-5ba8080ef6c1" configVersion="93c2be27808793a3f3eb056a4397f559d40d9305"/>
+		<Metadata name="CommonModule.НОП_ГлобальныйПоискСервер.Module" id="8892d5ca-a741-4809-a4ff-5ba8080ef6c1.0" configVersion="d2ce3d5578590b44551181aaeb2ca8bcbfd0cd82"/>
+		<Metadata name="CommonModule.НОП_ОтправитьЗаданиеНопиСервер" id="00a75809-49c2-4c4a-985a-186ada9c57c8" configVersion="80ef287510c2b6ba817017b39ba6f34c2dff3ffc"/>
+		<Metadata name="CommonModule.НОП_ОтправитьЗаданиеНопиСервер.Module" id="00a75809-49c2-4c4a-985a-186ada9c57c8.0" configVersion="6a71ac0c8c0fe507a9ec1e35fccb3b0d93206b98"/>
+		<Metadata name="Configuration.НОПик" id="997af21e-0c30-443e-ad61-125bdce09c6a" configVersion="7538eb269e137e937674fdf20a20faf7eb8ad945"/>
+		<Metadata name="Configuration.НОПик.MainSectionCommandInterface" id="032cea1d-06d5-4621-a4bb-699e4212e0e9.9" configVersion="8d70450ba65cda1fb989d2d0ac964cba83e14830"/>
+		<Metadata name="Configuration.НОПик.ManagedApplicationModule" id="032cea1d-06d5-4621-a4bb-699e4212e0e9.6" configVersion="774edbd52bb95d7ed21c32eef1b578bbdd9049ea"/>
+		<Metadata name="Constant.НОП_TTLКешаЧасы" id="b9c0d1e2-f3a4-4759-9870-7182a3b4c5d6" configVersion="caa36546dae9a064c97da94cd28fa9ffbb73943c"/>
+		<Metadata name="Constant.НОП_АдресСервисаНОПи" id="6f3cf139-88af-4b2b-9054-9a382f45f60d" configVersion="046ba30886472b3a068fb3ea792b51dc63ff7520"/>
+		<Metadata name="Constant.НОП_ТокенПодписки" id="c6d7e8f9-a0b1-4436-9547-e8f9a0b1c243" configVersion="12b7bcc8058c18f6bf6d76ade7b822d8b4f11461"/>
+		<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик" id="144b17a4-0025-493b-8094-e8577f30eff1" configVersion="6b9c0a3fc8cfead30ee9a48a2ebf2891c2706b5a">
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Attribute.Поле_2" id="0d6ab208-091e-4444-b444-dd08622bfe4a"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Dimension.Поле_1" id="15d44cb4-6307-47c1-bb30-ca87efaec37e"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.Поле_4" id="27e960db-0ce3-4859-a689-3ee3317e767c"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Dimension.Поле_0" id="51016788-5523-4b0f-b02b-c5a2acc04a03"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.Изображения" id="6f1891af-baac-475d-8aa0-63feea2b6468"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.Поле_3" id="86f5c220-7f45-41cc-bb4b-07616271100f"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.Статус" id="a1b2c3d4-e5f6-7890-abcd-ef1234567890"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.КодОтвета" id="b2c3d4e5-f6a7-8901-bcde-f12345678901"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.ТекстОшибки" id="c3d4e5f6-a7b8-9012-cdef-123456789012"/>
+			<Metadata name="InformationRegister.НОП_ИсторияВзаимодействияНопик.Resource.Поле_5" id="d4e5f6a7-b8c9-0123-def0-234567890123"/>
+		</Metadata>
+		<Metadata name="InformationRegister.НОП_КешОтветов" id="a7b2c1e0-3d4f-4a01-9c11-5e6f7a8b9c01" configVersion="5dba607737e98e68c9c2bcb681abfcb8fd4136c4">
+			<Metadata name="InformationRegister.НОП_КешОтветов.Dimension.ХешВопроса" id="a8b9c0d1-e2f3-4648-9759-607182a3b4c5"/>
+			<Metadata name="InformationRegister.НОП_КешОтветов.Resource.ТекстВопроса" id="d5e6f7a8-b9c0-4315-9426-3d4e5f607182"/>
+			<Metadata name="InformationRegister.НОП_КешОтветов.Resource.ТекстОтвета" id="e6f7a8b9-c0d1-4426-9537-4e5f60718293"/>
+			<Metadata name="InformationRegister.НОП_КешОтветов.Resource.ДатаЗаписи" id="f7a8b9c0-d1e2-4537-9648-5f607182a3b4"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="63c99ab4-c0d1-48e4-b2a4-33dbbac7c708" configVersion="f92cbdbdcb7d0e96a30a73c87cb45e56399e8362"/>
+		<Metadata name="Role.НОП_ОсновнаяРоль" id="c3b57f61-2c18-4dbc-8e68-34776501748d" configVersion="8a52cc486f63d3c775368ccffe963cf63434da64"/>
+		<Metadata name="Role.НОП_ОсновнаяРоль.Rights" id="c3b57f61-2c18-4dbc-8e68-34776501748d.0" configVersion="4ab748d21ab24472cfb2d198d98fb6510cf7c985"/>
+		<Metadata name="Subsystem.НОП_ПодсистемаКонтроляAPIМаркетплейсов" id="35638513-ca9d-4817-acbd-21193031b2c4" configVersion="69f3d43d2d2ce3b74146dc4d251de833fbbc15a5"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

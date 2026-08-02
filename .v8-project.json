@@ -1,0 +1,17 @@
+{
+  "v8path": "C:\\Program Files (x86)\\1cv8\\8.3.27.2130\\bin",
+  "databases": [
+    {
+      "id": "dev",
+      "name": "НОПик (разработка)",
+      "type": "file",
+      "path": "C:\\bases\\nopik",
+      "user": "Администратор (ОрловАВ)",
+      "password": "",
+      "aliases": ["dev", "разработка"],
+      "configSrc": ".",
+      "webUrl": "http://localhost:8083/nopik"
+    }
+  ],
+  "default": "dev"
+}
