@@ -46,6 +46,7 @@
 						<v8:content>Диагностика информационной базы</v8:content>
 					</v8:item>
 				</Title>
+				<Visible>false</Visible>
 				<ExtendedTooltip name="ПодменюДиагностикаИБРасширеннаяПодсказка" id="609" />
 				<ChildItems>
 					<Button name="КнопкаКтоВБазе" id="610">
