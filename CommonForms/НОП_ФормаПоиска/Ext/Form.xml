@@ -1,0 +1,1299 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Интеллектуальный поиск</v8:content>
+		</v8:item>
+	</Title>
+	<EnterKeyBehavior>DefaultButton</EnterKeyBehavior>
+	<AutoTitle>false</AutoTitle>
+	<ChildrenAlign>TitlesLeftDataAuto</ChildrenAlign>
+	<HorizontalAlign>Left</HorizontalAlign>
+	<CommandBarLocation>Top</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаМоиВопросыКомандПанель" id="620">
+				<Type>UsualButton</Type>
+				<CommandName>Form.Command.ОткрытьМоюИсторию</CommandName>
+				<ExtendedTooltip name="КнопкаМоиВопросыКомандПанельРасширеннаяПодсказка" id="621" />
+			</Button>
+			<Button name="КнопкаОткрытьНастройкиЧата" id="600">
+				<Type>UsualButton</Type>
+				<CommandName>Form.Command.ОткрытьНастройкиЧата</CommandName>
+				<ExtendedTooltip name="КнопкаОткрытьНастройкиЧатаРасширеннаяПодсказка" id="601" />
+			</Button>
+			<Button name="КнопкаЭкспортироватьЧат" id="602">
+				<Type>UsualButton</Type>
+				<CommandName>Form.Command.ЭкспортироватьЧат</CommandName>
+				<ExtendedTooltip name="КнопкаЭкспортироватьЧатРасширеннаяПодсказка" id="603" />
+			</Button>
+			<Button name="КнопкаОчиститьЧат" id="604">
+				<Type>UsualButton</Type>
+				<CommandName>Form.Command.ОчиститьЧат</CommandName>
+				<ExtendedTooltip name="КнопкаОчиститьЧатРасширеннаяПодсказка" id="605" />
+			</Button>
+			<Button name="КнопкаСтеретьКешОтветов" id="606">
+				<Type>UsualButton</Type>
+				<CommandName>Form.Command.СтеретьКешОтветов</CommandName>
+				<ExtendedTooltip name="КнопкаСтеретьКешОтветовРасширеннаяПодсказка" id="607" />
+			</Button>
+			<Popup name="ПодменюДиагностикаИБ" id="608">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Диагностика информационной базы</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ПодменюДиагностикаИБРасширеннаяПодсказка" id="609" />
+				<ChildItems>
+					<Button name="КнопкаКтоВБазе" id="610">
+						<Type>UsualButton</Type>
+						<CommandName>Form.Command.КтоВБазе</CommandName>
+						<ExtendedTooltip name="КнопкаКтоВБазеРасширеннаяПодсказка" id="611" />
+					</Button>
+					<Button name="КнопкаЧтоРаспухло" id="612">
+						<Type>UsualButton</Type>
+						<CommandName>Form.Command.ЧтоРаспухло</CommandName>
+						<ExtendedTooltip name="КнопкаЧтоРаспухлоРасширеннаяПодсказка" id="613" />
+					</Button>
+					<Button name="КнопкаПроверитьУпавшиеЗадания" id="614">
+						<Type>UsualButton</Type>
+						<CommandName>Form.Command.ПроверитьУпавшиеЗадания</CommandName>
+						<ExtendedTooltip name="КнопкаПроверитьУпавшиеЗаданияРасширеннаяПодсказка" id="615" />
+					</Button>
+					<Button name="КнопкаПроанализироватьОшибкиИБ" id="616">
+						<Type>UsualButton</Type>
+						<CommandName>Form.Command.ПроанализироватьОшибкиИБ</CommandName>
+						<ExtendedTooltip name="КнопкаПроанализироватьОшибкиИБРасширеннаяПодсказка" id="617" />
+					</Button>
+					<Button name="КнопкаОткрытьАдминистрированиеИБ" id="618">
+						<Type>UsualButton</Type>
+						<CommandName>Form.Command.ОткрытьАдминистрированиеИБ</CommandName>
+						<ExtendedTooltip name="КнопкаОткрытьАдминистрированиеИБРасширеннаяПодсказка" id="619" />
+					</Button>
+				</ChildItems>
+			</Popup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnPasteFromClipboard">ПриВставкеИзБуфераОбмена</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="СтраницыРезультатов" id="30">
+			<ToolTipRepresentation>None</ToolTipRepresentation>
+			<VerticalStretch>true</VerticalStretch>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="PagesResultРасширеннаяПодсказка" id="31" />
+			<ChildItems>
+				<Page name="СтраницаЧата" id="100">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Чат с НОПиК</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="СтраницаЧатаРасширеннаяПодсказка" id="101" />
+					<ChildItems>
+						<FormattedDocumentField name="ДокументЧата" id="102">
+							<DataPath>ДокументЧата</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content> </v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<TextColor>web:SlateBlue</TextColor>
+							<Font ref="style:TextFont" faceName="Gisha" height="12" kind="StyleItem" />
+							<ContextMenu name="ДокументЧатаКонтекстноеМеню" id="416" />
+							<ExtendedTooltip name="ДокументЧатаРасширеннаяПодсказка" id="104" />
+						</FormattedDocumentField>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаАдминистрированияИБ" id="105">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Операции с базой</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="СтраницаАдминистрированияИБРасширеннаяПодсказка" id="106" />
+					<ChildItems>
+						<UsualGroup name="ГруппаАдминистрированияИБ" id="107">
+							<Group>Vertical</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаАдминистрированияИБРасширеннаяПодсказка" id="108" />
+							<ChildItems>
+								<InputField name="ПолеИдентификаторИнформационнойБазы" id="109">
+									<DataPath>ИдентификаторИнформационнойБазы</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Идентификатор ИБ клиента</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Top</TitleLocation>
+									<ContextMenu name="ПолеИдентификаторИнформационнойБазыКонтекстноеМеню" id="127" />
+									<ExtendedTooltip name="ПолеИдентификаторИнформационнойБазыРасширеннаяПодсказка" id="110" />
+								</InputField>
+								<InputField name="ПолеОперацияАдминистрированияИБ" id="111">
+									<DataPath>ОперацияАдминистрированияИБ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Read-only операция</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Top</TitleLocation>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>check-config, check-modules, dump-config-to-files, list-extensions, get-platform-version, get-configuration-version</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="ПолеОперацияАдминистрированияИБКонтекстноеМеню" id="128" />
+									<ExtendedTooltip name="ПолеОперацияАдминистрированияИБРасширеннаяПодсказка" id="112" />
+								</InputField>
+								<InputField name="ПолеDryRunАдминистрированияИБ" id="113">
+									<DataPath>DryRunАдминистрированияИБ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Dry-run</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПолеDryRunАдминистрированияИБКонтекстноеМеню" id="129" />
+									<ExtendedTooltip name="ПолеDryRunАдминистрированияИБРасширеннаяПодсказка" id="114" />
+								</InputField>
+								<UsualGroup name="ГруппаКомандАдминистрированияИБ" id="115">
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКомандАдминистрированияИБРасширеннаяПодсказка" id="116" />
+									<ChildItems>
+										<Button name="КнопкаВыполнитьОперациюАдминистрированияИБ" id="117">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ВыполнитьОперациюАдминистрированияИБ</CommandName>
+											<ExtendedTooltip name="КнопкаВыполнитьОперациюАдминистрированияИБРасширеннаяПодсказка" id="118" />
+										</Button>
+										<Button name="КнопкаОбновитьСтатусОперацииАдминистрированияИБ" id="119">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОбновитьСтатусОперацииАдминистрированияИБ</CommandName>
+											<ExtendedTooltip name="КнопкаОбновитьСтатусОперацииАдминистрированияИБРасширеннаяПодсказка" id="120" />
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="ПолеИдентификаторЗаданияАдминистрированияИБ" id="121">
+									<DataPath>ИдентификаторЗаданияАдминистрированияИБ</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ID задания</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Top</TitleLocation>
+									<ContextMenu name="ПолеИдентификаторЗаданияАдминистрированияИБКонтекстноеМеню" id="130" />
+									<ExtendedTooltip name="ПолеИдентификаторЗаданияАдминистрированияИБРасширеннаяПодсказка" id="122" />
+								</InputField>
+								<InputField name="ПолеСтатусАдминистрированияИБ" id="123">
+									<DataPath>СтатусАдминистрированияИБ</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Top</TitleLocation>
+									<ContextMenu name="ПолеСтатусАдминистрированияИБКонтекстноеМеню" id="131" />
+									<ExtendedTooltip name="ПолеСтатусАдминистрированияИБРасширеннаяПодсказка" id="124" />
+								</InputField>
+								<InputField name="ПолеРезультатАдминистрированияИБ" id="125">
+									<DataPath>РезультатАдминистрированияИБ</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Результат</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Top</TitleLocation>
+									<Height>12</Height>
+									<MultiLine>true</MultiLine>
+									<ExtendedEdit>true</ExtendedEdit>
+									<ContextMenu name="ПолеРезультатАдминистрированияИБКонтекстноеМеню" id="132" />
+									<ExtendedTooltip name="ПолеРезультатАдминистрированияИБРасширеннаяПодсказка" id="126" />
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаИстория" id="300">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мои вопросы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="СтраницаИсторияРасширеннаяПодсказка" id="301" />
+					<ChildItems>
+						<UsualGroup name="ГруппаФильтрИстории" id="302">
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаФильтрИсторииРасширеннаяПодсказка" id="303" />
+							<ChildItems>
+								<InputField name="ПолеФильтрИстории" id="304">
+									<DataPath>ФильтрИстории</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Фильтр</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Left</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<HorizontalStretch>true</HorizontalStretch>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подстрока в тексте вопроса…</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="ПолеФильтрИсторииКонтекстноеМеню" id="305" />
+									<ExtendedTooltip name="ПолеФильтрИсторииРасширеннаяПодсказка" id="306" />
+									<Events>
+										<Event name="OnChange">ФильтрИсторииПриИзменении</Event>
+									</Events>
+								</InputField>
+								<Button name="КнопкаОбновитьИсторию" id="307">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ОбновитьМоюИсторию</CommandName>
+									<ExtendedTooltip name="КнопкаОбновитьИсториюРасширеннаяПодсказка" id="308" />
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<FormattedDocumentField name="СписокИстории" id="309">
+							<DataPath>ДокументИстории</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<VerticalStretch>true</VerticalStretch>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content> </v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="СписокИсторииКонтекстноеМеню" id="310" />
+							<ExtendedTooltip name="СписокИсторииРасширеннаяПодсказка" id="311" />
+						</FormattedDocumentField>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПодсказки" id="42">
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="PageHelpStringРасширеннаяПодсказка" id="43" />
+					<ChildItems>
+						<LabelDecoration name="СтрокаПодсказки" id="44">
+							<MaxWidth>75</MaxWidth>
+							<Title formatted="true" />
+							<ContextMenu name="СтрокаПодсказкиКонтекстноеМеню" id="45" />
+							<ExtendedTooltip name="СтрокаПодсказкиРасширеннаяПодсказка" id="46" />
+						</LabelDecoration>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНастройкиЧата" id="400">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки чата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="СтраницаНастройкиЧатаРасширеннаяПодсказка" id="401" />
+					<ChildItems>
+						<InputField name="ПолеРазмерТекстаЧата" id="402">
+							<DataPath>РазмерТекстаЧата</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<ContextMenu name="ПолеРазмерТекстаЧатаКонтекстноеМеню" id="417" />
+							<ExtendedTooltip name="ПолеРазмерТекстаЧатаРасширеннаяПодсказка" id="403">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Размер шрифта чата в пунктах (8..14)</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</InputField>
+						<InputField name="ПолеЖирныйАвторЧата" id="404">
+							<DataPath>ЖирныйАвторЧата</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ContextMenu name="ПолеЖирныйАвторЧатаКонтекстноеМеню" id="418" />
+							<ExtendedTooltip name="ПолеЖирныйАвторЧатаРасширеннаяПодсказка" id="405" />
+						</InputField>
+						<InputField name="ПолеТемаЦветовЧата" id="406">
+							<DataPath>ТемаЦветовЧата</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ContextMenu name="ПолеТемаЦветовЧатаКонтекстноеМеню" id="419" />
+							<ExtendedTooltip name="ПолеТемаЦветовЧатаРасширеннаяПодсказка" id="407" />
+						</InputField>
+						<UsualGroup name="ГруппаКнопокНастройкиЧата" id="408">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКнопокНастройкиЧатаРасширеннаяПодсказка" id="409" />
+							<ChildItems>
+								<Button name="КнопкаПрименитьНастройкиЧата" id="410">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПрименитьНастройкиЧата</CommandName>
+									<ExtendedTooltip name="КнопкаПрименитьНастройкиЧатаРасширеннаяПодсказка" id="411" />
+								</Button>
+								<Button name="КнопкаСброситьНастройкиЧата" id="412">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СброситьНастройкиЧата</CommandName>
+									<ExtendedTooltip name="КнопкаСброситьНастройкиЧатаРасширеннаяПодсказка" id="413" />
+								</Button>
+								<Button name="КнопкаЗакрытьНастройкиЧата" id="414">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗакрытьНастройкиЧата</CommandName>
+									<ExtendedTooltip name="КнопкаЗакрытьНастройкиЧатаРасширеннаяПодсказка" id="415" />
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаРезультатаПоиска" id="32">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="PageSearchResultРасширеннаяПодсказка" id="33" />
+					<ChildItems>
+						<Pages name="СтраницыРезультатаПоиска" id="70">
+							<PagesRepresentation>None</PagesRepresentation>
+							<ExtendedTooltip name="СтраницыРезультатаПоискаРасширеннаяПодсказка" id="71" />
+							<ChildItems>
+								<Page name="СтраницаРезультатаПоискаПрокрутка" id="72">
+									<ScrollOnCompress>true</ScrollOnCompress>
+									<ExtendedTooltip name="СтраницаРезультатаПоискаПрокруткаРасширеннаяПодсказка" id="73" />
+									<ChildItems>
+										<LabelDecoration name="РезультатыПоиска" id="24">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<VerticalStretch>true</VerticalStretch>
+											<Title formatted="true" />
+											<ContextMenu name="SearchResultКонтекстноеМеню" id="25" />
+											<ExtendedTooltip name="SearchResultРасширеннаяПодсказка" id="26" />
+											<Events>
+												<Event name="URLProcessing">РезультатыПоискаОбработкаНавигационнойСсылки</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+						<UsualGroup name="ГруппаНавигации" id="51">
+							<GroupVerticalAlign>Bottom</GroupVerticalAlign>
+							<ExtendedTooltip name="NavigateGroupРасширеннаяПодсказка" id="52" />
+							<ChildItems>
+								<LabelDecoration name="КнопкаНачало" id="53">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>В начало</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="bFirstКонтекстноеМеню" id="54" />
+									<ExtendedTooltip name="bFirstРасширеннаяПодсказка" id="55" />
+									<Events>
+										<Event name="Click">КнопкаНачалоНажатие</Event>
+									</Events>
+								</LabelDecoration>
+								<LabelDecoration name="КнопкаПредыдущая" id="56">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Предыдущая</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="bPrevКонтекстноеМеню" id="57" />
+									<ExtendedTooltip name="bPrevРасширеннаяПодсказка" id="58" />
+									<Events>
+										<Event name="Click">КнопкаПредыдущаяНажатие</Event>
+									</Events>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаТекущаяСтраница" id="74">
+									<ToolTipRepresentation>None</ToolTipRepresentation>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаТекущаяСтраницаРасширеннаяПодсказка" id="75" />
+									<ChildItems>
+										<LabelDecoration name="ДекорацияТекущаяСтраница" id="76">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияТекущаяСтраницаКонтекстноеМеню" id="77" />
+											<ExtendedTooltip name="ДекорацияТекущаяСтраницаРасширеннаяПодсказка" id="78" />
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияТекущаяСтраницаЗначение" id="79">
+											<ContextMenu name="ДекорацияТекущаяСтраницаЗначениеКонтекстноеМеню" id="80" />
+											<ExtendedTooltip name="ДекорацияТекущаяСтраницаЗначениеРасширеннаяПодсказка" id="81" />
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="КнопкаСледующая" id="62">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Следующая</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="bNextКонтекстноеМеню" id="63" />
+									<ExtendedTooltip name="bNextРасширеннаяПодсказка" id="64" />
+									<Events>
+										<Event name="Click">КнопкаСледующаяНажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПоиска" id="40">
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ShowTitle>false</ShowTitle>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="PageNotFoundРасширеннаяПодсказка" id="41" />
+					<ChildItems>
+						<LabelDecoration name="СтрокаНеНайдено" id="21">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;fontsize 12&gt;По запросу &lt;/&gt;&lt;fontsize 12&gt;ничего не найдено.
+&lt;/&gt;
+&lt;fontsize 10&gt;&lt;b&gt;&lt;color #008000&gt;Рекомендации:&lt;/&gt;&lt;/&gt;&lt;/&gt;
+
+&lt;font Arial&gt;&lt;fontsize 10&gt;&lt;b&gt;&lt;bgcolor #ffffff&gt;&lt;color #333333&gt;Упростите запрос, исключив из него какое-либо слово.&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;
+
+&lt;font Arial&gt;&lt;fontsize 10&gt;&lt;b&gt;&lt;bgcolor #ffffff&gt;&lt;color #333333&gt;Воспользуйтесь поиском по началу слова.&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;
+Используйте звездочку (*) в качестве окончания.
+Например, поиск стро* найдет все документы, которые содержат слова, начинающиеся на стро – Журнал "Строительство и ремонт", "ООО СтройКомплект" и т.д.
+
+&lt;font Arial&gt;&lt;fontsize 10&gt;&lt;b&gt;&lt;bgcolor #ffffff&gt;&lt;color #333333&gt;Воспользуйтесь нечетким поиском&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;.
+Используйте решетку (#).
+Например, Сентинель#2 найдет все документы, содержащие такие слова, которые отличаются от слова Сентинель на одну или две буквы.
+
+&lt;font Arial&gt;&lt;fontsize 10&gt;&lt;b&gt;&lt;bgcolor #ffffff&gt;&lt;color #333333&gt;Ищите синонимы.&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;
+Используйте восклицательный знак (!).
+Например, поиск !инструкция найдет все документы в которых встречаются слова инструкция, предписание, указание.</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СтрокаНеНайденоКонтекстноеМеню" id="22" />
+							<ExtendedTooltip name="СтрокаНеНайденоРасширеннаяПодсказка" id="23" />
+						</LabelDecoration>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаПоиска" id="1">
+			<HorizontalStretch>true</HorizontalStretch>
+			<VerticalStretch>true</VerticalStretch>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>DontUse</ThroughAlign>
+			<ExtendedTooltip name="ГруппаПоискаРасширеннаяПодсказка" id="2" />
+			<ChildItems>
+				<InputField name="СтрокаПоиска" id="3">
+					<DataPath>СтрокаПоиска</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Интеллектуальный поиск</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сообщение для НОПиК. Префикс ".." или "//" — поиск по конфигурации.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<VerticalStretch>true</VerticalStretch>
+					<PasswordMode>false</PasswordMode>
+					<MultiLine>true</MultiLine>
+					<ExtendedEdit>true</ExtendedEdit>
+					<ClearButton>true</ClearButton>
+					<AutoShowClearButtonMode>Always</AutoShowClearButtonMode>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сообщение для НОПиК…</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="SearchStringКонтекстноеМеню" id="4" />
+					<ExtendedTooltip name="SearchStringРасширеннаяПодсказка" id="5" />
+					<Events>
+						<Event name="OnChange">СтрокаПоискаПриИзменении</Event>
+						<Event name="StartChoice">СтрокаПоискаНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<UsualGroup name="ГруппаПанельВвода" id="200">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Group>Horizontal</Group>
+					<ChildrenAlign>ItemsRightTitlesLeft</ChildrenAlign>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПанельВводаРасширеннаяПодсказка" id="201" />
+					<ChildItems>
+						<UsualGroup name="ГруппаПоискаИстория" id="82">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа поиска история</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа поиска история</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПоискаИсторияРасширеннаяПодсказка" id="83" />
+							<ChildItems>
+								<Button name="ИсторияПоиска" id="84">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ИсторияПоиска</CommandName>
+									<ExtendedTooltip name="ИсторияПоискаExtendedTooltip" id="85" />
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="КнопкаМоиВопросы" id="500">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ОткрытьМоюИсторию</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Мои вопросы</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="КнопкаМоиВопросыРасширеннаяПодсказка" id="501" />
+						</Button>
+						<UsualGroup name="ГруппаВложения" id="420">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВложенияРасширеннаяПодсказка" id="421" />
+							<ChildItems>
+								<Button name="КнопкаВставитьИзображение" id="422">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ВставитьИзображение</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вставить изображение</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнопкаВставитьИзображениеРасширеннаяПодсказка" id="423" />
+								</Button>
+								<PictureField name="ПредпросмотрИзображения" id="424">
+									<DataPath>АдресИзображенияЗапроса</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вложение</v8:content>
+										</v8:item>
+									</Title>
+									<Width>8</Width>
+									<Height>4</Height>
+									<ContextMenu name="ПредпросмотрИзображенияКонтекстноеМеню" id="425" />
+									<ExtendedTooltip name="ПредпросмотрИзображенияРасширеннаяПодсказка" id="426" />
+								</PictureField>
+								<LabelField name="ПодписьИзображенияЗапроса" id="427">
+									<DataPath>ОписаниеИзображенияЗапроса</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ПодписьИзображенияЗапросаКонтекстноеМеню" id="428" />
+									<ExtendedTooltip name="ПодписьИзображенияЗапросаРасширеннаяПодсказка" id="429" />
+								</LabelField>
+								<Button name="КнопкаУдалитьИзображение" id="430">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.УдалитьИзображение</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удалить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнопкаУдалитьИзображениеРасширеннаяПодсказка" id="431" />
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОтправить" id="86">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отправить</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>None</ToolTipRepresentation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОтправитьРасширеннаяПодсказка" id="87" />
+							<ChildItems>
+								<Button name="КнопкаПоиска" id="6">
+									<Type>UsualButton</Type>
+									<DefaultButton>true</DefaultButton>
+									<CommandName>Form.Command.ВыполнитьПоиск</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отправить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнопкаПоискаРасширеннаяПодсказка" id="7" />
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СтрокаПоиска" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущаяПозиция" id="3">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>0</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗначенияРезультата" id="4">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоследниеЗапросы" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Последние запросы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИсторияЧата" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История чата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторИнформационнойБазы" id="7">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>150</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОперацияАдминистрированияИБ" id="8">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>60</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="DryRunАдминистрированияИБ" id="9">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторЗаданияАдминистрированияИБ" id="10">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>120</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусАдминистрированияИБ" id="11">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>30</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РезультатАдминистрированияИБ" id="12">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверкаОбновленияВыполнена" id="13">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПропуститьСледующееИзменениеСтрокиПоиска" id="14">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтложенныйТекстЗапроса" id="15">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтложеннаяДлинаДоПлейсхолдера" id="16">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НомерПопыткиНОПиК" id="17">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РазмерТекстаЧата" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Размер шрифта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЖирныйАвторЧата" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Жирный «Вы:» / «НОПиК:»</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТемаЦветовЧата" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цветовая тема</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВсеТуры" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все туры чата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДокументЧата" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диалог с НОПиК</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:fd="http://v8.1c.ru/8.2/data/formatted-document">fd:FormattedDocument</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДокументИстории" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История взаимодействия с НОПиК</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:fd="http://v8.1c.ru/8.2/data/formatted-document">fd:FormattedDocument</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрИстории" id="18">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзображениеЗапросаBase64" id="24">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресИзображенияЗапроса" id="25">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОписаниеИзображенияЗапроса" id="26">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>200</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтложенноеИзображениеBase64" id="27">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РекомендованныеВопросыСервиса" id="28">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторДвижкаЧата" id="29">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>150</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РежимОтложенногоAPI" id="30">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыполнитьПоиск" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить поиск</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьПоиск</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ИсторияПоиска" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История поиска</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История поиска</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.History</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИсторияПоиска</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПроверитьОбновление" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить сервис</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить доступность RAG-сервиса НОПик</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроверитьОбновлениеКоманда</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьАдминистрированиеИБ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Операции ИБ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть read-only операции над информационной базой клиента</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьАдминистрированиеИБ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВыполнитьОперациюАдминистрированияИБ" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поставить задачу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поставить read-only задачу во внешний automation-service</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьОперациюАдминистрированияИБ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьМоюИсторию" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои вопросы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть мою историю диалога с НОПи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьМоюИсторию</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьМоюИсторию" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перечитать историю взаимодействия с сервером</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьМоюИсторию</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОчиститьЧат" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить чат</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить окно чата (запись в регистре истории сохраняется)</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьЧат</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПроанализироватьОшибкиИБ" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Что не так?</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Собрать последние ошибки журнала регистрации и попросить НОПи объяснить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроанализироватьОшибкиИБ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СтеретьКешОтветов" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стереть кеш ответов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить все локально закешированные ответы (следующие запросы пойдут на сервис)</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СтеретьКешОтветов</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЭкспортироватьЧат" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить чат…</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить текущий чат в файл Markdown</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЭкспортироватьЧат</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьСтатусОперацииАдминистрированияИБ" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статус</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить текущий статус ранее поставленной задачи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьСтатусОперацииАдминистрированияИБ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьНастройкиЧата" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки чата…</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Размер шрифта, жирность авторов, цветовая тема чата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьНастройкиЧата</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПрименитьНастройкиЧата" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПрименитьНастройкиЧата</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СброситьНастройкиЧата" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По умолчанию</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СброситьНастройкиЧата</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗакрытьНастройкиЧата" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗакрытьНастройкиЧата</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьСтатусПодписки" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус подписки…</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перепроверить статус подписки на бэкенде НОПи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьСтатусПодписки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВставитьИзображение" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вставить изображение из буфера</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ВставитьИзображение</Action>
+		</Command>
+		<Command name="УдалитьИзображение" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить изображение</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УдалитьИзображение</Action>
+		</Command>
+		<Command name="КтоВБазе" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кто в базе</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать активные сеансы информационной базы (read-only)</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КтоВБазе</Action>
+		</Command>
+		<Command name="ЧтоРаспухло" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Что распухло</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Топ-20 таблиц по количеству записей (read-only)</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЧтоРаспухло</Action>
+		</Command>
+		<Command name="ПроверитьУпавшиеЗадания" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Упавшие задания</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регламентные и фоновые задания, завершившиеся аварийно за последние 7 дней (read-only)</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроверитьУпавшиеЗадания</Action>
+		</Command>
+	</Commands>
+</Form>
