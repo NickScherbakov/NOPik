@@ -12,17 +12,18 @@
 	<HorizontalAlign>Left</HorizontalAlign>
 	<CommandBarLocation>Top</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1" />
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnPasteFromClipboard">ПриВставкеИзБуфераОбмена</Event>
 	</Events>
 	<ChildItems>
 		<Pages name="СтраницыРезультатов" id="30">
 			<ToolTipRepresentation>None</ToolTipRepresentation>
 			<VerticalStretch>true</VerticalStretch>
 			<PagesRepresentation>None</PagesRepresentation>
-			<ExtendedTooltip name="PagesResultРасширеннаяПодсказка" id="31"/>
+			<ExtendedTooltip name="PagesResultРасширеннаяПодсказка" id="31" />
 			<ChildItems>
 				<Page name="СтраницаЧата" id="100">
 					<Title>
@@ -33,7 +34,7 @@
 					</Title>
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="СтраницаЧатаРасширеннаяПодсказка" id="101"/>
+					<ExtendedTooltip name="СтраницаЧатаРасширеннаяПодсказка" id="101" />
 					<ChildItems>
 						<FormattedDocumentField name="ДокументЧата" id="102">
 							<DataPath>ДокументЧата</DataPath>
@@ -49,9 +50,9 @@
 							<HorizontalStretch>true</HorizontalStretch>
 							<VerticalStretch>true</VerticalStretch>
 							<TextColor>web:SlateBlue</TextColor>
-							<Font ref="style:TextFont" faceName="Gisha" height="12" kind="StyleItem"/>
-							<ContextMenu name="ДокументЧатаКонтекстноеМеню" id="416"/>
-							<ExtendedTooltip name="ДокументЧатаРасширеннаяПодсказка" id="104"/>
+							<Font ref="style:TextFont" faceName="Gisha" height="12" kind="StyleItem" />
+							<ContextMenu name="ДокументЧатаКонтекстноеМеню" id="416" />
+							<ExtendedTooltip name="ДокументЧатаРасширеннаяПодсказка" id="104" />
 						</FormattedDocumentField>
 					</ChildItems>
 				</Page>
@@ -64,12 +65,12 @@
 					</Title>
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="СтраницаАдминистрированияИБРасширеннаяПодсказка" id="106"/>
+					<ExtendedTooltip name="СтраницаАдминистрированияИБРасширеннаяПодсказка" id="106" />
 					<ChildItems>
 						<UsualGroup name="ГруппаАдминистрированияИБ" id="107">
 							<Group>Vertical</Group>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаАдминистрированияИБРасширеннаяПодсказка" id="108"/>
+							<ExtendedTooltip name="ГруппаАдминистрированияИБРасширеннаяПодсказка" id="108" />
 							<ChildItems>
 								<InputField name="ПолеИдентификаторИнформационнойБазы" id="109">
 									<DataPath>ИдентификаторИнформационнойБазы</DataPath>
@@ -80,8 +81,8 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Top</TitleLocation>
-									<ContextMenu name="ПолеИдентификаторИнформационнойБазыКонтекстноеМеню" id="127"/>
-									<ExtendedTooltip name="ПолеИдентификаторИнформационнойБазыРасширеннаяПодсказка" id="110"/>
+									<ContextMenu name="ПолеИдентификаторИнформационнойБазыКонтекстноеМеню" id="127" />
+									<ExtendedTooltip name="ПолеИдентификаторИнформационнойБазыРасширеннаяПодсказка" id="110" />
 								</InputField>
 								<InputField name="ПолеОперацияАдминистрированияИБ" id="111">
 									<DataPath>ОперацияАдминистрированияИБ</DataPath>
@@ -98,8 +99,8 @@
 											<v8:content>check-config, check-modules, dump-config-to-files, list-extensions, get-platform-version, get-configuration-version</v8:content>
 										</v8:item>
 									</InputHint>
-									<ContextMenu name="ПолеОперацияАдминистрированияИБКонтекстноеМеню" id="128"/>
-									<ExtendedTooltip name="ПолеОперацияАдминистрированияИБРасширеннаяПодсказка" id="112"/>
+									<ContextMenu name="ПолеОперацияАдминистрированияИБКонтекстноеМеню" id="128" />
+									<ExtendedTooltip name="ПолеОперацияАдминистрированияИБРасширеннаяПодсказка" id="112" />
 								</InputField>
 								<InputField name="ПолеDryRunАдминистрированияИБ" id="113">
 									<DataPath>DryRunАдминистрированияИБ</DataPath>
@@ -109,23 +110,23 @@
 											<v8:content>Dry-run</v8:content>
 										</v8:item>
 									</Title>
-									<ContextMenu name="ПолеDryRunАдминистрированияИБКонтекстноеМеню" id="129"/>
-									<ExtendedTooltip name="ПолеDryRunАдминистрированияИБРасширеннаяПодсказка" id="114"/>
+									<ContextMenu name="ПолеDryRunАдминистрированияИБКонтекстноеМеню" id="129" />
+									<ExtendedTooltip name="ПолеDryRunАдминистрированияИБРасширеннаяПодсказка" id="114" />
 								</InputField>
 								<UsualGroup name="ГруппаКомандАдминистрированияИБ" id="115">
 									<Group>Horizontal</Group>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаКомандАдминистрированияИБРасширеннаяПодсказка" id="116"/>
+									<ExtendedTooltip name="ГруппаКомандАдминистрированияИБРасширеннаяПодсказка" id="116" />
 									<ChildItems>
 										<Button name="КнопкаВыполнитьОперациюАдминистрированияИБ" id="117">
 											<Type>UsualButton</Type>
 											<CommandName>Form.Command.ВыполнитьОперациюАдминистрированияИБ</CommandName>
-											<ExtendedTooltip name="КнопкаВыполнитьОперациюАдминистрированияИБРасширеннаяПодсказка" id="118"/>
+											<ExtendedTooltip name="КнопкаВыполнитьОперациюАдминистрированияИБРасширеннаяПодсказка" id="118" />
 										</Button>
 										<Button name="КнопкаОбновитьСтатусОперацииАдминистрированияИБ" id="119">
 											<Type>UsualButton</Type>
 											<CommandName>Form.Command.ОбновитьСтатусОперацииАдминистрированияИБ</CommandName>
-											<ExtendedTooltip name="КнопкаОбновитьСтатусОперацииАдминистрированияИБРасширеннаяПодсказка" id="120"/>
+											<ExtendedTooltip name="КнопкаОбновитьСтатусОперацииАдминистрированияИБРасширеннаяПодсказка" id="120" />
 										</Button>
 									</ChildItems>
 								</UsualGroup>
@@ -139,8 +140,8 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Top</TitleLocation>
-									<ContextMenu name="ПолеИдентификаторЗаданияАдминистрированияИБКонтекстноеМеню" id="130"/>
-									<ExtendedTooltip name="ПолеИдентификаторЗаданияАдминистрированияИБРасширеннаяПодсказка" id="122"/>
+									<ContextMenu name="ПолеИдентификаторЗаданияАдминистрированияИБКонтекстноеМеню" id="130" />
+									<ExtendedTooltip name="ПолеИдентификаторЗаданияАдминистрированияИБРасширеннаяПодсказка" id="122" />
 								</InputField>
 								<InputField name="ПолеСтатусАдминистрированияИБ" id="123">
 									<DataPath>СтатусАдминистрированияИБ</DataPath>
@@ -152,8 +153,8 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Top</TitleLocation>
-									<ContextMenu name="ПолеСтатусАдминистрированияИБКонтекстноеМеню" id="131"/>
-									<ExtendedTooltip name="ПолеСтатусАдминистрированияИБРасширеннаяПодсказка" id="124"/>
+									<ContextMenu name="ПолеСтатусАдминистрированияИБКонтекстноеМеню" id="131" />
+									<ExtendedTooltip name="ПолеСтатусАдминистрированияИБРасширеннаяПодсказка" id="124" />
 								</InputField>
 								<InputField name="ПолеРезультатАдминистрированияИБ" id="125">
 									<DataPath>РезультатАдминистрированияИБ</DataPath>
@@ -168,8 +169,8 @@
 									<Height>12</Height>
 									<MultiLine>true</MultiLine>
 									<ExtendedEdit>true</ExtendedEdit>
-									<ContextMenu name="ПолеРезультатАдминистрированияИБКонтекстноеМеню" id="132"/>
-									<ExtendedTooltip name="ПолеРезультатАдминистрированияИБРасширеннаяПодсказка" id="126"/>
+									<ContextMenu name="ПолеРезультатАдминистрированияИБКонтекстноеМеню" id="132" />
+									<ExtendedTooltip name="ПолеРезультатАдминистрированияИБРасширеннаяПодсказка" id="126" />
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -184,14 +185,14 @@
 					</Title>
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="СтраницаИсторияРасширеннаяПодсказка" id="301"/>
+					<ExtendedTooltip name="СтраницаИсторияРасширеннаяПодсказка" id="301" />
 					<ChildItems>
 						<UsualGroup name="ГруппаФильтрИстории" id="302">
 							<HorizontalStretch>true</HorizontalStretch>
 							<Group>Horizontal</Group>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаФильтрИсторииРасширеннаяПодсказка" id="303"/>
+							<ExtendedTooltip name="ГруппаФильтрИсторииРасширеннаяПодсказка" id="303" />
 							<ChildItems>
 								<InputField name="ПолеФильтрИстории" id="304">
 									<DataPath>ФильтрИстории</DataPath>
@@ -210,8 +211,8 @@
 											<v8:content>Подстрока в тексте вопроса…</v8:content>
 										</v8:item>
 									</InputHint>
-									<ContextMenu name="ПолеФильтрИсторииКонтекстноеМеню" id="305"/>
-									<ExtendedTooltip name="ПолеФильтрИсторииРасширеннаяПодсказка" id="306"/>
+									<ContextMenu name="ПолеФильтрИсторииКонтекстноеМеню" id="305" />
+									<ExtendedTooltip name="ПолеФильтрИсторииРасширеннаяПодсказка" id="306" />
 									<Events>
 										<Event name="OnChange">ФильтрИсторииПриИзменении</Event>
 									</Events>
@@ -219,7 +220,7 @@
 								<Button name="КнопкаОбновитьИсторию" id="307">
 									<Type>UsualButton</Type>
 									<CommandName>Form.Command.ОбновитьМоюИсторию</CommandName>
-									<ExtendedTooltip name="КнопкаОбновитьИсториюРасширеннаяПодсказка" id="308"/>
+									<ExtendedTooltip name="КнопкаОбновитьИсториюРасширеннаяПодсказка" id="308" />
 								</Button>
 							</ChildItems>
 						</UsualGroup>
@@ -227,9 +228,9 @@
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<HorizontalStretch>true</HorizontalStretch>
 							<VerticalStretch>true</VerticalStretch>
-							<Title formatted="true"/>
-							<ContextMenu name="СписокИсторииКонтекстноеМеню" id="310"/>
-							<ExtendedTooltip name="СписокИсторииРасширеннаяПодсказка" id="311"/>
+							<Title formatted="true" />
+							<ContextMenu name="СписокИсторииКонтекстноеМеню" id="310" />
+							<ExtendedTooltip name="СписокИсторииРасширеннаяПодсказка" id="311" />
 							<Events>
 								<Event name="URLProcessing">СписокИсторииОбработкаНавигационнойСсылки</Event>
 							</Events>
@@ -239,13 +240,13 @@
 				<Page name="СтраницаПодсказки" id="42">
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="PageHelpStringРасширеннаяПодсказка" id="43"/>
+					<ExtendedTooltip name="PageHelpStringРасширеннаяПодсказка" id="43" />
 					<ChildItems>
 						<LabelDecoration name="СтрокаПодсказки" id="44">
 							<MaxWidth>75</MaxWidth>
-							<Title formatted="true"/>
-							<ContextMenu name="СтрокаПодсказкиКонтекстноеМеню" id="45"/>
-							<ExtendedTooltip name="СтрокаПодсказкиРасширеннаяПодсказка" id="46"/>
+							<Title formatted="true" />
+							<ContextMenu name="СтрокаПодсказкиКонтекстноеМеню" id="45" />
+							<ExtendedTooltip name="СтрокаПодсказкиРасширеннаяПодсказка" id="46" />
 						</LabelDecoration>
 					</ChildItems>
 				</Page>
@@ -258,12 +259,12 @@
 					</Title>
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="СтраницаНастройкиЧатаРасширеннаяПодсказка" id="401"/>
+					<ExtendedTooltip name="СтраницаНастройкиЧатаРасширеннаяПодсказка" id="401" />
 					<ChildItems>
 						<InputField name="ПолеРазмерТекстаЧата" id="402">
 							<DataPath>РазмерТекстаЧата</DataPath>
 							<TitleLocation>Left</TitleLocation>
-							<ContextMenu name="ПолеРазмерТекстаЧатаКонтекстноеМеню" id="417"/>
+							<ContextMenu name="ПолеРазмерТекстаЧатаКонтекстноеМеню" id="417" />
 							<ExtendedTooltip name="ПолеРазмерТекстаЧатаРасширеннаяПодсказка" id="403">
 								<Title formatted="false">
 									<v8:item>
@@ -276,36 +277,36 @@
 						<InputField name="ПолеЖирныйАвторЧата" id="404">
 							<DataPath>ЖирныйАвторЧата</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<ContextMenu name="ПолеЖирныйАвторЧатаКонтекстноеМеню" id="418"/>
-							<ExtendedTooltip name="ПолеЖирныйАвторЧатаРасширеннаяПодсказка" id="405"/>
+							<ContextMenu name="ПолеЖирныйАвторЧатаКонтекстноеМеню" id="418" />
+							<ExtendedTooltip name="ПолеЖирныйАвторЧатаРасширеннаяПодсказка" id="405" />
 						</InputField>
 						<InputField name="ПолеТемаЦветовЧата" id="406">
 							<DataPath>ТемаЦветовЧата</DataPath>
 							<TitleLocation>Left</TitleLocation>
 							<ListChoiceMode>true</ListChoiceMode>
-							<ContextMenu name="ПолеТемаЦветовЧатаКонтекстноеМеню" id="419"/>
-							<ExtendedTooltip name="ПолеТемаЦветовЧатаРасширеннаяПодсказка" id="407"/>
+							<ContextMenu name="ПолеТемаЦветовЧатаКонтекстноеМеню" id="419" />
+							<ExtendedTooltip name="ПолеТемаЦветовЧатаРасширеннаяПодсказка" id="407" />
 						</InputField>
 						<UsualGroup name="ГруппаКнопокНастройкиЧата" id="408">
 							<Group>Horizontal</Group>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаКнопокНастройкиЧатаРасширеннаяПодсказка" id="409"/>
+							<ExtendedTooltip name="ГруппаКнопокНастройкиЧатаРасширеннаяПодсказка" id="409" />
 							<ChildItems>
 								<Button name="КнопкаПрименитьНастройкиЧата" id="410">
 									<Type>UsualButton</Type>
 									<CommandName>Form.Command.ПрименитьНастройкиЧата</CommandName>
-									<ExtendedTooltip name="КнопкаПрименитьНастройкиЧатаРасширеннаяПодсказка" id="411"/>
+									<ExtendedTooltip name="КнопкаПрименитьНастройкиЧатаРасширеннаяПодсказка" id="411" />
 								</Button>
 								<Button name="КнопкаСброситьНастройкиЧата" id="412">
 									<Type>UsualButton</Type>
 									<CommandName>Form.Command.СброситьНастройкиЧата</CommandName>
-									<ExtendedTooltip name="КнопкаСброситьНастройкиЧатаРасширеннаяПодсказка" id="413"/>
+									<ExtendedTooltip name="КнопкаСброситьНастройкиЧатаРасширеннаяПодсказка" id="413" />
 								</Button>
 								<Button name="КнопкаЗакрытьНастройкиЧата" id="414">
 									<Type>UsualButton</Type>
 									<CommandName>Form.Command.ЗакрытьНастройкиЧата</CommandName>
-									<ExtendedTooltip name="КнопкаЗакрытьНастройкиЧатаРасширеннаяПодсказка" id="415"/>
+									<ExtendedTooltip name="КнопкаЗакрытьНастройкиЧатаРасширеннаяПодсказка" id="415" />
 								</Button>
 							</ChildItems>
 						</UsualGroup>
@@ -313,23 +314,23 @@
 				</Page>
 				<Page name="СтраницаРезультатаПоиска" id="32">
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="PageSearchResultРасширеннаяПодсказка" id="33"/>
+					<ExtendedTooltip name="PageSearchResultРасширеннаяПодсказка" id="33" />
 					<ChildItems>
 						<Pages name="СтраницыРезультатаПоиска" id="70">
 							<PagesRepresentation>None</PagesRepresentation>
-							<ExtendedTooltip name="СтраницыРезультатаПоискаРасширеннаяПодсказка" id="71"/>
+							<ExtendedTooltip name="СтраницыРезультатаПоискаРасширеннаяПодсказка" id="71" />
 							<ChildItems>
 								<Page name="СтраницаРезультатаПоискаПрокрутка" id="72">
 									<ScrollOnCompress>true</ScrollOnCompress>
-									<ExtendedTooltip name="СтраницаРезультатаПоискаПрокруткаРасширеннаяПодсказка" id="73"/>
+									<ExtendedTooltip name="СтраницаРезультатаПоискаПрокруткаРасширеннаяПодсказка" id="73" />
 									<ChildItems>
 										<LabelDecoration name="РезультатыПоиска" id="24">
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<HorizontalStretch>true</HorizontalStretch>
 											<VerticalStretch>true</VerticalStretch>
-											<Title formatted="true"/>
-											<ContextMenu name="SearchResultКонтекстноеМеню" id="25"/>
-											<ExtendedTooltip name="SearchResultРасширеннаяПодсказка" id="26"/>
+											<Title formatted="true" />
+											<ContextMenu name="SearchResultКонтекстноеМеню" id="25" />
+											<ExtendedTooltip name="SearchResultРасширеннаяПодсказка" id="26" />
 											<Events>
 												<Event name="URLProcessing">РезультатыПоискаОбработкаНавигационнойСсылки</Event>
 											</Events>
@@ -340,7 +341,7 @@
 						</Pages>
 						<UsualGroup name="ГруппаНавигации" id="51">
 							<GroupVerticalAlign>Bottom</GroupVerticalAlign>
-							<ExtendedTooltip name="NavigateGroupРасширеннаяПодсказка" id="52"/>
+							<ExtendedTooltip name="NavigateGroupРасширеннаяПодсказка" id="52" />
 							<ChildItems>
 								<LabelDecoration name="КнопкаНачало" id="53">
 									<Title formatted="false">
@@ -350,8 +351,8 @@
 										</v8:item>
 									</Title>
 									<Hyperlink>true</Hyperlink>
-									<ContextMenu name="bFirstКонтекстноеМеню" id="54"/>
-									<ExtendedTooltip name="bFirstРасширеннаяПодсказка" id="55"/>
+									<ContextMenu name="bFirstКонтекстноеМеню" id="54" />
+									<ExtendedTooltip name="bFirstРасширеннаяПодсказка" id="55" />
 									<Events>
 										<Event name="Click">КнопкаНачалоНажатие</Event>
 									</Events>
@@ -364,8 +365,8 @@
 										</v8:item>
 									</Title>
 									<Hyperlink>true</Hyperlink>
-									<ContextMenu name="bPrevКонтекстноеМеню" id="57"/>
-									<ExtendedTooltip name="bPrevРасширеннаяПодсказка" id="58"/>
+									<ContextMenu name="bPrevКонтекстноеМеню" id="57" />
+									<ExtendedTooltip name="bPrevРасширеннаяПодсказка" id="58" />
 									<Events>
 										<Event name="Click">КнопкаПредыдущаяНажатие</Event>
 									</Events>
@@ -375,7 +376,7 @@
 									<Group>Horizontal</Group>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаТекущаяСтраницаРасширеннаяПодсказка" id="75"/>
+									<ExtendedTooltip name="ГруппаТекущаяСтраницаРасширеннаяПодсказка" id="75" />
 									<ChildItems>
 										<LabelDecoration name="ДекорацияТекущаяСтраница" id="76">
 											<Title formatted="false">
@@ -384,12 +385,12 @@
 													<v8:content>Страница</v8:content>
 												</v8:item>
 											</Title>
-											<ContextMenu name="ДекорацияТекущаяСтраницаКонтекстноеМеню" id="77"/>
-											<ExtendedTooltip name="ДекорацияТекущаяСтраницаРасширеннаяПодсказка" id="78"/>
+											<ContextMenu name="ДекорацияТекущаяСтраницаКонтекстноеМеню" id="77" />
+											<ExtendedTooltip name="ДекорацияТекущаяСтраницаРасширеннаяПодсказка" id="78" />
 										</LabelDecoration>
 										<LabelDecoration name="ДекорацияТекущаяСтраницаЗначение" id="79">
-											<ContextMenu name="ДекорацияТекущаяСтраницаЗначениеКонтекстноеМеню" id="80"/>
-											<ExtendedTooltip name="ДекорацияТекущаяСтраницаЗначениеРасширеннаяПодсказка" id="81"/>
+											<ContextMenu name="ДекорацияТекущаяСтраницаЗначениеКонтекстноеМеню" id="80" />
+											<ExtendedTooltip name="ДекорацияТекущаяСтраницаЗначениеРасширеннаяПодсказка" id="81" />
 										</LabelDecoration>
 									</ChildItems>
 								</UsualGroup>
@@ -401,8 +402,8 @@
 										</v8:item>
 									</Title>
 									<Hyperlink>true</Hyperlink>
-									<ContextMenu name="bNextКонтекстноеМеню" id="63"/>
-									<ExtendedTooltip name="bNextРасширеннаяПодсказка" id="64"/>
+									<ContextMenu name="bNextКонтекстноеМеню" id="63" />
+									<ExtendedTooltip name="bNextРасширеннаяПодсказка" id="64" />
 									<Events>
 										<Event name="Click">КнопкаСледующаяНажатие</Event>
 									</Events>
@@ -415,7 +416,7 @@
 					<ToolTipRepresentation>None</ToolTipRepresentation>
 					<ShowTitle>false</ShowTitle>
 					<ScrollOnCompress>true</ScrollOnCompress>
-					<ExtendedTooltip name="PageNotFoundРасширеннаяПодсказка" id="41"/>
+					<ExtendedTooltip name="PageNotFoundРасширеннаяПодсказка" id="41" />
 					<ChildItems>
 						<LabelDecoration name="СтрокаНеНайдено" id="21">
 							<AutoMaxWidth>false</AutoMaxWidth>
@@ -442,8 +443,8 @@
 Например, поиск !инструкция найдет все документы в которых встречаются слова инструкция, предписание, указание.</v8:content>
 								</v8:item>
 							</Title>
-							<ContextMenu name="СтрокаНеНайденоКонтекстноеМеню" id="22"/>
-							<ExtendedTooltip name="СтрокаНеНайденоРасширеннаяПодсказка" id="23"/>
+							<ContextMenu name="СтрокаНеНайденоКонтекстноеМеню" id="22" />
+							<ExtendedTooltip name="СтрокаНеНайденоРасширеннаяПодсказка" id="23" />
 						</LabelDecoration>
 					</ChildItems>
 				</Page>
@@ -456,7 +457,7 @@
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ThroughAlign>DontUse</ThroughAlign>
-			<ExtendedTooltip name="ГруппаПоискаРасширеннаяПодсказка" id="2"/>
+			<ExtendedTooltip name="ГруппаПоискаРасширеннаяПодсказка" id="2" />
 			<ChildItems>
 				<InputField name="СтрокаПоиска" id="3">
 					<DataPath>СтрокаПоиска</DataPath>
@@ -490,8 +491,8 @@
 							<v8:content>Сообщение для НОПиК…</v8:content>
 						</v8:item>
 					</InputHint>
-					<ContextMenu name="SearchStringКонтекстноеМеню" id="4"/>
-					<ExtendedTooltip name="SearchStringРасширеннаяПодсказка" id="5"/>
+					<ContextMenu name="SearchStringКонтекстноеМеню" id="4" />
+					<ExtendedTooltip name="SearchStringРасширеннаяПодсказка" id="5" />
 					<Events>
 						<Event name="OnChange">СтрокаПоискаПриИзменении</Event>
 						<Event name="StartChoice">СтрокаПоискаНачалоВыбора</Event>
@@ -503,7 +504,7 @@
 					<ChildrenAlign>ItemsRightTitlesLeft</ChildrenAlign>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПанельВводаРасширеннаяПодсказка" id="201"/>
+					<ExtendedTooltip name="ГруппаПанельВводаРасширеннаяПодсказка" id="201" />
 					<ChildItems>
 						<UsualGroup name="ГруппаПоискаИстория" id="82">
 							<Title>
@@ -520,12 +521,60 @@
 							</ToolTip>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаПоискаИсторияРасширеннаяПодсказка" id="83"/>
+							<ExtendedTooltip name="ГруппаПоискаИсторияРасширеннаяПодсказка" id="83" />
 							<ChildItems>
 								<Button name="ИсторияПоиска" id="84">
 									<Type>UsualButton</Type>
 									<CommandName>Form.Command.ИсторияПоиска</CommandName>
-									<ExtendedTooltip name="ИсторияПоискаExtendedTooltip" id="85"/>
+									<ExtendedTooltip name="ИсторияПоискаExtendedTooltip" id="85" />
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаВложения" id="420">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВложенияРасширеннаяПодсказка" id="421" />
+							<ChildItems>
+								<Button name="КнопкаВставитьИзображение" id="422">
+									<CommandName>Form.Command.ВставитьИзображение</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вставить изображение</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнопкаВставитьИзображениеРасширеннаяПодсказка" id="423" />
+								</Button>
+								<PictureField name="ПредпросмотрИзображения" id="424">
+									<DataPath>АдресИзображенияЗапроса</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вложение</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<Width>8</Width>
+									<Height>4</Height>
+									<ContextMenu name="ПредпросмотрИзображенияКонтекстноеМеню" id="425" />
+									<ExtendedTooltip name="ПредпросмотрИзображенияРасширеннаяПодсказка" id="426" />
+								</PictureField>
+								<LabelField name="ПодписьИзображенияЗапроса" id="427">
+									<DataPath>ОписаниеИзображенияЗапроса</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ПодписьИзображенияЗапросаКонтекстноеМеню" id="428" />
+									<ExtendedTooltip name="ПодписьИзображенияЗапросаРасширеннаяПодсказка" id="429" />
+								</LabelField>
+								<Button name="КнопкаУдалитьИзображение" id="430">
+									<CommandName>Form.Command.УдалитьИзображение</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удалить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнопкаУдалитьИзображениеРасширеннаяПодсказка" id="431" />
 								</Button>
 							</ChildItems>
 						</UsualGroup>
@@ -538,7 +587,7 @@
 							</Title>
 							<ToolTipRepresentation>None</ToolTipRepresentation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаОтправитьРасширеннаяПодсказка" id="87"/>
+							<ExtendedTooltip name="ГруппаОтправитьРасширеннаяПодсказка" id="87" />
 							<ChildItems>
 								<Button name="КнопкаПоиска" id="6">
 									<Type>UsualButton</Type>
@@ -550,7 +599,7 @@
 											<v8:content>Отправить</v8:content>
 										</v8:item>
 									</Title>
-									<ExtendedTooltip name="КнопкаПоискаРасширеннаяПодсказка" id="7"/>
+									<ExtendedTooltip name="КнопкаПоискаРасширеннаяПодсказка" id="7" />
 								</Button>
 							</ChildItems>
 						</UsualGroup>
@@ -768,6 +817,65 @@
 				<v8:Type>xs:string</v8:Type>
 				<v8:StringQualifiers>
 					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзображениеЗапросаBase64" id="24">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресИзображенияЗапроса" id="25">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОписаниеИзображенияЗапроса" id="26">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>200</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтложенноеИзображениеBase64" id="27">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РекомендованныеВопросыСервиса" id="28">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторДвижкаЧата" id="29">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>150</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РежимОтложенногоAPI" id="30">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
@@ -1032,6 +1140,24 @@
 			</ToolTip>
 			<Action>ОбновитьСтатусПодписки</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВставитьИзображение" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вставить изображение из буфера</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ВставитьИзображение</Action>
+		</Command>
+		<Command name="УдалитьИзображение" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить изображение</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УдалитьИзображение</Action>
 		</Command>
 	</Commands>
 </Form>
