@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-**НОПик** (NOPik) — a 1C:Enterprise 8.3 **configuration extension** (AddOn) that integrates an AI-powered RAG (Retrieval-Augmented Generation) service into the global search bar of any 1C application (primarily УТ 11). All object names are prefixed `НОП_`. Platform compatibility: 8.3.16+. Current version: 1.0.6.1.
+**НОПик** (NOPik) — a 1C:Enterprise 8.3 **configuration extension** (AddOn) that integrates an AI-powered RAG (Retrieval-Augmented Generation) service into the global search bar of any 1C application (primarily УТ 11). All object names are prefixed `НОП_`. Platform compatibility: 8.3.16+. Current version: 1.1.0.
 
 ## Development workflow
 
